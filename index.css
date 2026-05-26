@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --color-maroon-50: #ffe8ef;
+  --color-maroon-100: #ffd2dd;
+  --color-maroon-200: #f5a8bb;
+  --color-maroon-300: #d87a96;
+  --color-maroon-400: #b34f72;
+  --color-maroon-500: #7c243f;
+  --color-maroon-600: #5a162d;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  letter-spacing: -0.015em;
+  background: #0f172a;
+}
+
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(125, 211, 252, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(125, 211, 252, 0.08) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(circle at center, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.12));
+}
+
+.warm-gradient-glow {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(80px);
+  opacity: 0.45;
+}
+
+.glow-1 {
+  width: 360px;
+  height: 360px;
+  top: -100px;
+  right: -80px;
+  background: radial-gradient(circle, rgba(255, 236, 173, 0.6), rgba(124, 36, 63, 0));
+}
+
+.glow-2 {
+  width: 320px;
+  height: 320px;
+  bottom: -90px;
+  left: -80px;
+  background: radial-gradient(circle, rgba(255, 228, 181, 0.5), rgba(42, 62, 98, 0));
+}
+
+.firefly {
+  position: absolute;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 255, 245, 1) 0%, rgba(255, 235, 140, 0.85) 45%, rgba(255, 215, 80, 0.1) 100%);
+  box-shadow: 0 0 8px rgba(255, 245, 200, 0.9), 0 0 22px rgba(255, 224, 130, 0.6);
+  animation-name: drift, pulse;
+  animation-iteration-count: infinite, infinite;
+  animation-timing-function: linear, ease-in-out;
+}
+
+@keyframes drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  25% {
+    transform: translate3d(25px, -18px, 0);
+  }
+  50% {
+    transform: translate3d(-12px, -30px, 0);
+  }
+  75% {
+    transform: translate3d(18px, 8px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}

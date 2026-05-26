@@ -1,0 +1,115 @@
+{
+  "siteName": "waniaspace.com",
+  "person": {
+    "name": "Wania Yousaf",
+    "title": "AI Engineer and Product Designer",
+    "location": "Pakistan",
+    "availability": "Available for AI product roles and consulting",
+    "email": "hello@waniaspace.com"
+  },
+  "hero": {
+    "strapline": "Designing intelligent systems with premium user experiences.",
+    "summary": "I build production AI applications end-to-end: data pipelines, model development, MLOps automation, and polished interfaces that users actually love.",
+    "ctas": [
+      { "label": "Start a Project", "href": "#contact" },
+      { "label": "View Work", "href": "#projects" }
+    ]
+  },
+  "metrics": [
+    { "label": "AI Products Shipped", "value": "18+" },
+    { "label": "Models Deployed", "value": "45+" },
+    { "label": "Latency Reduction", "value": "62%" },
+    { "label": "Global Users Reached", "value": "1.2M+" }
+  ],
+  "sections": [
+    {
+      "key": "expertise",
+      "title": "AI Engineering Expertise",
+      "items": [
+        "Generative AI app architecture, prompt systems, and evaluation pipelines",
+        "LLM integrations with vector search, retrieval augmentation, and tool calling",
+        "Classical ML and deep learning for recommendation, NLP, and forecasting",
+        "End-to-end MLOps: experiment tracking, CI/CD, model monitoring, and rollback",
+        "Responsible AI: guardrails, bias checks, adversarial testing, and secure inference"
+      ]
+    },
+    {
+      "key": "stack",
+      "title": "Core AI and Backend Stack",
+      "items": [
+        "Python, FastAPI, Node.js, TypeScript",
+        "PyTorch, TensorFlow, scikit-learn, XGBoost",
+        "LangChain, LlamaIndex, OpenAI APIs, Hugging Face",
+        "PostgreSQL, Redis, MongoDB, pgvector",
+        "Docker, Kubernetes, GitHub Actions, Terraform"
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Design and Product Tooling",
+      "items": [
+        "Figma for design systems, high-fidelity prototypes, and component governance",
+        "Framer Motion, Tailwind CSS, and accessibility-first interface implementation",
+        "Product analytics with event instrumentation and funnel diagnosis",
+        "Notion roadmapping and sprint planning for cross-functional delivery"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior AI Engineer",
+      "company": "Intelligent Systems Lab",
+      "period": "2024 - Present",
+      "highlights": [
+        "Led architecture for an AI assistant platform serving enterprise support teams.",
+        "Deployed retrieval-augmented workflows that improved answer precision by 39%.",
+        "Implemented model observability and fail-safe routing to maintain SLA targets."
+      ]
+    },
+    {
+      "role": "Machine Learning Engineer",
+      "company": "Digital Product Studio",
+      "period": "2022 - 2024",
+      "highlights": [
+        "Built forecasting and anomaly detection models for operations and finance teams.",
+        "Cut inference costs by building dynamic model routing and caching layers.",
+        "Collaborated with design to ship AI features with transparent user feedback states."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Clinical Intelligence Co-Pilot",
+      "summary": "An AI assistant for healthcare teams with retrieval, summarization, and compliance-aware answer generation.",
+      "stack": "FastAPI, GPT APIs, Vector DB, React",
+      "impact": "Reduced manual triage time by 48%."
+    },
+    {
+      "name": "AI Risk Detection Engine",
+      "summary": "Real-time fraud and anomaly scoring pipeline with explainable outputs for analysts.",
+      "stack": "Python, XGBoost, Kafka, Redis",
+      "impact": "Improved fraud catch rate by 31% while lowering false positives."
+    },
+    {
+      "name": "Demand Forecasting Suite",
+      "summary": "Multi-horizon forecasting toolkit with auto-retraining and drift alerts.",
+      "stack": "PyTorch, Airflow, PostgreSQL, Docker",
+      "impact": "Saved teams 120+ planning hours per month."
+    }
+  ],
+  "certifications": [
+    "Machine Learning Specialization",
+    "Deep Learning Specialization",
+    "MLOps Engineering Professional",
+    "Cloud AI Engineer Certification"
+  ],
+  "publications": [
+    "Efficient Retrieval Pipelines for Domain-Specific LLM Assistants",
+    "Human-Centered Prompt Evaluation in Production AI Products",
+    "Monitoring Drift and Trust Signals in High-Stakes AI Interfaces"
+  ],
+  "education": [
+    "BS in Computer Science",
+    "Advanced coursework in AI, Statistics, and Human-Computer Interaction"
+  ]
+}
